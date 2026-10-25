@@ -1,2 +1,2 @@
-Par
-https://www.parrotsec.org/download/
+[Parrot OS](https://www.parrotsec.org/download/)
+
